@@ -1,0 +1,34 @@
+<html>
+<head>
+  <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+  <script src="https://unpkg.com/@c-frame/aframe-physics-system@4.2.3/dist/aframe-physics-system.min.js"></script>
+  <script src="script.js"></script>
+  <script src="bullet.js"></script>
+</head>
+  <body>
+    <a-scene stats>
+      <a-assets>
+        <a-asset-item id="ak47" src="./ak47_model.glb"></a-asset-item>
+        <audio id="shoot" src="ak47_shooting_sound.mp3" preload="auto"></audio>
+      </a-assets>
+
+
+      <a-plane static-body position="0 0 -4" rotation="-90 0 0" width="50" height="50" color="#7BC8A4"></a-plane>
+      
+      <a-box color="#fff" position="-0.55 0.6 -5" dynamic-body></a-box>
+      <a-box color="#00f" position="0.55 0.6 -5" dynamic-body></a-box>
+      <a-box color="#000" position="0 1.6 -5" dynamic-body></a-box>
+
+      <a-box color="#fff" position="-1.55 0.6 -5" dynamic-body></a-box>
+      <a-box color="#00f" position="1.55 0.6 -5" dynamic-body></a-box>
+      <a-box color="#000" position="1 1.6 -5" dynamic-body></a-box>
+      <a-camera look-controls="pointerLockEnabled: true;">
+        <a-cursor></a-cursor>
+        <a-entity id="ak47gun" gltf-model="#ak47" sound="src: #shoot; poolSize: 30; volume: 1" position="0 -0.5 3" rotation="0 90 0"></a-entity>
+      </a-camera>
+
+      <a-sky color="#ACACFF"></a-sky>
+      
+    </a-scene>
+  </body>
+</html>
