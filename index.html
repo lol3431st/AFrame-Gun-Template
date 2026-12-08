@@ -4,6 +4,7 @@
   <script src="https://unpkg.com/@c-frame/aframe-physics-system@4.2.3/dist/aframe-physics-system.min.js"></script>
   <script src="script.js"></script>
   <script src="bullet.js"></script>
+  <script src="Gun.js"></script>
 </head>
   <body>
     <a-scene stats>
@@ -24,7 +25,7 @@
       <a-box color="#000" position="1 1.6 -5" dynamic-body></a-box>
       <a-camera look-controls="pointerLockEnabled: true;">
         <a-cursor></a-cursor>
-        <a-entity id="ak47gun" gltf-model="#ak47" sound="src: #shoot; poolSize: 30; volume: 1" position="0 -0.5 3" rotation="0 90 0"></a-entity>
+        <!--<a-entity id="ak47gun" gltf-model="#ak47" sound="src: #shoot; poolSize: 30; volume: 1" position="0 -0.5 3" rotation="0 90 0"></a-entity>-->
       </a-camera>
 
       <a-sky color="#ACACFF"></a-sky>
